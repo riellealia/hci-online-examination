@@ -5,3 +5,6 @@ data/*.sqlite-shm
 data/*.sqlite-wal
 /data/backups/
 .env
+/docs/node_modules/
+/docs/package.json
+/docs/package-lock.json
